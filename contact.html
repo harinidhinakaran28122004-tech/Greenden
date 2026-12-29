@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Greenden</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-white text-gray-900">
+
+    <nav class="sticky top-0 z-10 flex items-center justify-between bg-green-100 px-5 py-4 shadow-md">
+        <a href="index.html" class="text-2xl font-semibold uppercase">Greenden</a>
+        <ul class="flex items-center gap-4 text-sm md:gap-8 md:text-base">
+            <li><a class="hover:text-green-700" href="index.html">Home</a></li>
+            <li><a class="hover:text-green-700" href="product.html">Products</a></li>
+            <li><a class="font-semibold text-green-800" href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="contact" class="bg-white">
+        <div class="py-8 lg:py-16 px-4 mx-auto max-w-screen-md">
+
+            <h2 class="mb-4 text-4xl font-extrabold text-center text-gray-900">Contact Us</h2>
+
+            <p class="mb-8 text-center text-gray-500 sm:text-xl">
+                Have any questions? Contact us. We are happy to help you.
+            </p>
+
+            <form action="#" class="space-y-8">
+
+                <div>
+                    <label for="email" class="block mb-2 text-sm font-medium">Your email</label>
+                    <input type="email" id="email" class="block w-full p-2.5 bg-gray-50 border border-gray-300 rounded-lg" placeholder="name@gmail.com" required>
+                </div>
+
+                <div>
+                    <label for="subject" class="block mb-2 text-sm font-medium">Subject</label>
+                    <input type="text" id="subject" class="block w-full p-3 bg-gray-50 border border-gray-300 rounded-lg" placeholder="Enter subject" required>
+                </div>
+
+                <div>
+                    <label for="message" class="block mb-2 text-sm font-medium">Your message</label>
+                    <textarea id="message" rows="6" class="block w-full p-2.5 bg-gray-50 border border-gray-300 rounded-lg" placeholder="Enter your message"></textarea>
+                </div>
+
+                <button type="submit" class="py-3 px-5 text-white rounded-lg bg-green-700 hover:bg-green-800">
+                    Send message
+                </button>
+
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-green-100 px-5 py-8 text-center">
+        <p class="text-xl font-semibold">Greenden</p>
+        <p class="mt-2 text-sm text-gray-700">&copy; 2026 Greenden. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
